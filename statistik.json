@@ -1,0 +1,52 @@
+{
+  "judul": "Prediksi SAS Genap Matematika Tingkat Lanjut Kelas XII SMA/MA",
+  "tahun_penyusunan": 2026,
+  "status": "Bank soal latihan prediksi orisinal, bukan naskah ujian resmi",
+  "total_soal": 1000,
+  "pilihan_ganda": 800,
+  "isian": 200,
+  "soal_bergambar": 157,
+  "bab": {
+    "Bab 4 - Analisis Data dan Peluang": 500,
+    "Bab 3 - Integral": 500
+  },
+  "level": {
+    "C2": {
+      "jumlah": 150,
+      "PG": 120,
+      "isian": 30,
+      "bergambar": 22
+    },
+    "C3": {
+      "jumlah": 250,
+      "PG": 200,
+      "isian": 50,
+      "bergambar": 35
+    },
+    "C4": {
+      "jumlah": 300,
+      "PG": 240,
+      "isian": 60,
+      "bergambar": 50
+    },
+    "C5": {
+      "jumlah": 300,
+      "PG": 240,
+      "isian": 60,
+      "bergambar": 50
+    }
+  },
+  "sesi_rekomendasi": {
+    "PG": 35,
+    "isian": 5,
+    "waktu_menit": 90,
+    "bobot_per_soal": 2.5
+  },
+  "ref_materi": "Keputusan Kepala BSKAP 046/H/KR/2025; Buku Matematika Tingkat Lanjut XII Revisi 2025",
+  "dokumen_historis": [
+    "2023/2024 SAS MT Lanjut Fase F: https://id.scribd.com/document/752285927/Sas-Mat-Tingkat-Lanjut-Fase-f-Genap-2023-2024",
+    "2024/2025 kisi-kisi SAS: https://id.scribd.com/document/887766791/Kisi-kisi-Soal-SAS-Matematika-Lanjut-2425",
+    "2025/2026 kisi-kisi XII: https://id.scribd.com/document/1065308100/Kisi-kisi-Usas-Mtk-Lanjut-Xii-Genap"
+  ],
+  "catatan": "Level Bloom merupakan klasifikasi rancangan, memerlukan telaah guru. Tidak terdapat aturan nasional tunggal 35 PG +5 isian/90 menit untuk SAS seluruh SMA."
+}
